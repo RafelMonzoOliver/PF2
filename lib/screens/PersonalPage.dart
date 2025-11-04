@@ -37,8 +37,8 @@ class _PersonalPage extends State<Personalpage> {
           Divider(),
           _crearEmail(),
           _crearPassword(),
-          Divider(),
-          _crearData(context),
+          //Divider(),
+          //_crearData(context),
           Divider(),
           _crearDropdown(),
 
@@ -52,7 +52,7 @@ class _PersonalPage extends State<Personalpage> {
                 "nom": _nom,
                 "cognoms": _cognoms,
                 "email": _email,
-                "data": _data,
+                //"data": _data,
                 "pais": _pais
               });
             },
